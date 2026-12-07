@@ -209,6 +209,7 @@ class MainActivity : ComponentActivity() {
         lastUserLat = lat
         lastUserLng = lng
 
+        // Memindahkan kamera ke lokasi GPS pengguna secara instan dan responsif
         mapView.mapboxMap.setCamera(
             CameraOptions.Builder()
                 .center(Point.fromLngLat(lng, lat))
